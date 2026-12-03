@@ -1,0 +1,23 @@
+@use "../utilities/variables" as v;
+
+
+.carrusel_cafe {
+    width: 100%;
+    max-width: 38rem;
+    overflow: hidden;
+    border-radius: v.$radio-componentes;
+    border: 1px solid v.$color-borde;
+
+    .carousel-item img {
+        aspect-ratio: 3/2;
+        height: auto;
+        object-fit: contain;
+        background: v.$color-fondo;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        background-color: v.$color-control-carrusel;
+        width: 12%;
+    }
+}

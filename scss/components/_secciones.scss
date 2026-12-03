@@ -1,0 +1,21 @@
+.contenido1_section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 20px;
+    margin-bottom: 20px;
+
+    figure {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    ul {
+        text-align: center;
+        list-style: none;
+    }
+}

@@ -1,0 +1,24 @@
+@use "../utilities/variables" as v;
+
+.btn_cafe {
+    &,
+    &:visited {
+        background: v.$color-acento;
+        border: 1px solid v.$color-acento;
+        color: v.$color-fondo;
+        font-size: 1rem;
+        font-weight: v.$peso-negrita;
+        white-space: normal;
+    }
+
+    &:hover,
+    &:focus-visible {
+        background: v.$color-texto;
+        border-color: v.$color-texto;
+        color: v.$color-fondo;
+    }
+
+    &:active {
+        background: v.$color-acento-activo;
+    }
+}

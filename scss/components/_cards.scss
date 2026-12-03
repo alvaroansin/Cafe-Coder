@@ -1,0 +1,22 @@
+@use "../utilities/variables" as v;
+
+
+.tarjeta_cafe,
+.modal_cafe {
+    background-color: v.$color-tarjeta;
+    color: v.$color-texto;
+    border: 1px solid v.$color-borde;
+    border-radius: v.$radio-componentes;
+}
+
+
+.tarjeta_cafe {
+    h2 {
+        color: v.$color-acento;
+    }
+
+    li {
+        font-size: 1.1rem;
+        line-height: 1.9;
+    }
+}

@@ -11,20 +11,24 @@
     }
 
     .navbar-nav {
-        gap: 0.5ren;
+        gap: 0.5rem;
 
     }
 
     .nav-link {
         color: v.$color-acento;
-    
-    }
+        font-size: 1.1rem;
+        padding: 0.5rem 0.75rem;
 
-    &:hover,
-    &:focus-visible,
-    &:active {
-        color: v.$color-texto;
+        &:visited {
+            color: v.$color-acento;
+        }
 
+        &:hover,
+        &:focus-visible,
+        &.active {
+            color: v.$color-texto;
+        }
     }   
 
     .navbar-toggler:focus-visible {
@@ -40,6 +44,6 @@
     height: auto;
     max-height: 90px;
     object-fit: contain;
-    
+
 }
 

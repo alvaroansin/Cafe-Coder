@@ -18,6 +18,7 @@ https://alvaroansin.github.io/Cafe-Coder/
 
 ## Tecnologías que utilicé
 
+- SCSS para crear los estilos.
 - HTML para la estructura de las páginas.
 - CSS para los colores, tipografía y diseño.
 - Flexbox para la barra de navegación y el contenido de las secciones.
@@ -36,7 +37,7 @@ A partir de 768 px aumenta el espacio interior de los contenedores. Desde 1024 p
 
 - `index.html`: página de inicio.
 - `pages/`: menú, envíos, contacto y sobre nosotros.
-- `css/styles.css`: estilos compartidos por las cinco páginas.
+- `scss/main.css`: estilos compartidos por las cinco páginas.
 - `assets/icons/`: imágenes y logos del sitio.
 - `assets/images/`: fotografías del carrusel. 
 
@@ -47,8 +48,6 @@ A partir de 768 px aumenta el espacio interior de los contenedores. Desde 1024 p
 3. Usar los enlaces de la barra de navegación para recorrer las páginas.
 
 
-## Nota al profesor 
-Muchas gracias por las clases tan bien explicadas, me atrase un poco en las entregas por temas, médicos y laborales.
-En breve me pongo al dia !
+
 
 Saludos Atte: Álvaro Ansín.

@@ -1,19 +1,25 @@
 // Partials
 @use "base/base";
 @use "base/tipografia";
+@use "components/imagenes";
+@use "components/secciones";
 @use "layout/nav";
 @use "layout/footer";
 @use "layout/grillas";
-@use "layout/header
+@use "layout/header";
+@use "components/carrusel";
+@use "components/cards";
+@use "components/buttons";
+
 
 // Anidamiento 
-// Layout/_nav.scss usa & para los estados de los enlaces.
+// Layout/_nav.scss y components/_buttons.scss usan & para sus estados.
 
 // Variables
-// Definidos en utilities/_variables.scss
+// Los colores, la fuente y los anchos están en utilities/_variables.scss.
 
 // Extend
 
 // Mixins
-// Definidos en utilities/_mixins.scss
-// layout/_grillas.scss usa desde para tablet y escritorio
+// layout/_grillas.scss usa el mixin desde de utilities/_mixins.scss.
+
