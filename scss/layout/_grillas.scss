@@ -1,0 +1,180 @@
+@use "../utilities/variables" as v;
+@use "../utilities/mixins.scss" as m;
+
+
+.inicio_grid,
+.menu_grid,
+.sn_grid,
+.envios_grid,
+.contacto_grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding: 1rem;
+
+    >section {
+        min-width: 0;
+        margin-bottom: 0;
+    }
+
+}
+
+
+.inicio_grid {
+    grid-template-areas:
+        "bienvenida"
+        "descubre";
+
+        >section:nth-child(1) {
+            grid-area: bienvenida;
+        }
+
+        >section:nth-child(2) {
+            grid-area: descubre;
+        }
+}
+
+
+
+.menu_grid {
+    grid-template-areas:
+        "cabecera"
+        "cafes"
+        "desayunos"
+        "bebidas";
+    align-content: start;
+
+}
+
+
+.menu_cafes {
+    grid-area: cafes;
+}
+
+
+
+.menu_desayunos {
+    grid-area: desayunos;
+}
+
+
+.menu_bebidas {
+    grid-area: bebidas;
+}
+
+
+.contacto_grid {
+    grid-template-areas:
+        "presentacion"
+        "datos";
+    align-content: start;
+}
+
+
+.contacto_presentacion {
+    grid-area: presentacion;
+}
+
+
+.contaco_datos {
+    grid-area: datos;
+}
+
+
+.envios_grid {
+    grid-template-areas:
+        "presentacion"
+        "pasos"
+        "coste"
+        "pedidos";
+    align-content: start;
+}
+
+
+.envios_presentacion {
+    grid-area: presentacion;
+}
+
+
+.envios_pasos {
+    grid-area: pasos;
+}
+
+
+.envios_coste {
+    grid-area: coste;
+}
+
+
+.envios_pedidos {
+    grid-area: pedidos;
+}
+
+
+.sn_grid {
+    grid-template-areas:
+        "historia"
+        "filosofia";
+    align-content: start;
+}
+
+
+.sn_historia{
+    grid-area: historia;
+}
+
+
+.sn_filosofia {
+    grid-area: filosofia;
+}
+
+
+@include m.desde (v.$ancho-tablet) {
+    .inicio_grid,
+    .menu_grid,
+    .sn_grid,
+    .envios_grid,
+    .contacto_grid {
+        padding: 2rem;
+    }
+}
+
+
+@include m.desde(v.$ancho-escritorio) {
+    .inicio_grid {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas: "bienvenida descubre";
+    }
+
+    .menu_grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "cabecera cabecera cabecera"
+            "cafes desayunos bebidas";
+        align-items: start;
+    }
+
+    .contacto_grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas: "presentacion datos";
+        align-items: center;
+    }
+
+    .envios_grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "presentacion pasos"
+            "coste pedidos";
+        align-items: start;
+    }
+
+    .sn_grid {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas: "historia filosofia";
+        align-items: center;
+    }
+}
+

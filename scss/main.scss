@@ -1,7 +1,19 @@
 // Partials
 @use "base/base";
 @use "base/tipografia";
-// Anidamiento
+@use "layout/nav";
+@use "layout/footer";
+@use "layout/grillas";
+@use "layout/header
+
+// Anidamiento 
+// Layout/_nav.scss usa & para los estados de los enlaces.
+
 // Variables
+// Definidos en utilities/_variables.scss
+
 // Extend
+
 // Mixins
+// Definidos en utilities/_mixins.scss
+// layout/_grillas.scss usa desde para tablet y escritorio

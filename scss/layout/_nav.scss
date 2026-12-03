@@ -1,0 +1,45 @@
+@use "../utilities/variables" as v;
+
+
+.navbar_cafe {
+    padding: 1rem 1.25rem;
+    gap: 1rem;
+    border-bottom: 1px solid v.$color-borde;
+
+    .marca {
+        max-width: 55%;
+    }
+
+    .navbar-nav {
+        gap: 0.5ren;
+
+    }
+
+    .nav-link {
+        color: v.$color-acento;
+    
+    }
+
+    &:hover,
+    &:focus-visible,
+    &:active {
+        color: v.$color-texto;
+
+    }   
+
+    .navbar-toggler:focus-visible {
+        outline: 3px solid v.$color-texto;
+    }
+}
+
+
+.marca_logo {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 90px;
+    object-fit: contain;
+    
+}
+

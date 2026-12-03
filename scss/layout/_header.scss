@@ -1,0 +1,11 @@
+.menu_cabcera {
+    grid-area: cabecera;
+    min-width: 0;
+    margin-bottom: 0;
+    text-align: center;
+
+    .img_responsive {
+        width: 100%;
+        max-width: 18rem;
+    }
+}
