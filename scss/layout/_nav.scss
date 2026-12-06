@@ -7,7 +7,7 @@
     border-bottom: 1px solid v.$color-borde;
 
     .marca {
-        max-width: 55%;
+    max-width: min(55%, 10rem);
     }
 
     .navbar-nav {
@@ -16,25 +16,36 @@
     }
 
     .nav-link {
+    color: v.$color-acento;
+    font-size: 1.1rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    transition: color 180ms ease, background-color 180ms ease;
+
+    &:visited {
         color: v.$color-acento;
-        font-size: 1.1rem;
-        padding: 0.5rem 0.75rem;
+    }
 
-        &:visited {
-            color: v.$color-acento;
-        }
+    &:hover,
+    &:focus-visible,
+    &.active {
+        color: v.$color-texto;
+    }
 
-        &:hover,
-        &:focus-visible,
-        &.active {
-            color: v.$color-texto;
-        }
+    &:hover,
+    &:focus-visible {
+        background-color: v.$color-borde;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        transition: none;
+    }
+}
     }   
 
     .navbar-toggler:focus-visible {
         outline: 3px solid v.$color-texto;
     }
-}
 
 
 .marca_logo {

@@ -1,6 +1,69 @@
+@use "../utilities/variables" as v;
+
 .img_responsive {
     display: block;
     width: 80%;
     height: auto;
     margin-inline: auto;
+}
+
+.logo-apertura {
+    --duracion: 2.4s;
+
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    overflow: hidden;
+    pointer-events: none;
+
+    .mostrar-intro & {
+        display: block;
+        animation: retirar-intro var(--duracion) step-end forwards;
+    }
+
+    &__mitad {
+        position: absolute;
+        inset: 0;
+        background: v.$color-fondo url("../assets/icons/logo.webp")
+            center / min(100vw, 270vh) auto no-repeat;
+        animation: abrir-logo var(--duracion) cubic-bezier(.22, .61, .36, 1) both;
+
+        &--superior {
+            clip-path: inset(0 0 50% 0);
+            --desplazamiento: -50%;
+        }
+
+        &--inferior {
+            clip-path: inset(50% 0 0 0);
+            --desplazamiento: 50%;
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .mostrar-intro & {
+            display: none;
+        }
+    }
+}
+
+@keyframes abrir-logo {
+    0%,
+    25% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(var(--desplazamiento));
+    }
+}
+
+@keyframes retirar-intro {
+    from {
+        visibility: visible;
+    }
+
+    to {
+        visibility: hidden;
+    }
 }

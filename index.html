@@ -12,9 +12,34 @@
     <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption:ital@0;1&display=swap" rel="stylesheet">
     <title>Coder Café | Inicio</title>
     <meta name="description" content="Disfruta de las mejores variedades de café y bizcochos de la ciudad estamos en Madrid en la calle Alcalá 32.">
+    <script>
+    (() => {
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            return;
+        }
+
+        const clave = "cafe-coder-intro-vista";
+
+        try {
+            if (sessionStorage.getItem(clave)) {
+                return;
+            }
+
+            sessionStorage.setItem(clave, "1");
+        } catch {
+            // Si el navegador bloquea el almacenamiento, se muestra la apertura.
+        }
+
+        document.documentElement.classList.add("mostrar-intro");
+    })();
+</script>
 </head>
 
 <body>
+    <div class="logo-apertura" aria-hidden="true">
+        <div class="logo-apertura__mitad logo-apertura__mitad--superior"></div>
+        <div class="logo-apertura__mitad logo-apertura__mitad--inferior"></div>
+    </div>
     <header class="header1">
         <nav class="navbar navbar-expand-lg navbar_cafe" data-bs-theme="dark" aria-label="Navegación principal">
             <a class="navbar-brand marca" href="./index.html"><img src="./assets/icons/logo.webp" alt="Logo Coder Café"

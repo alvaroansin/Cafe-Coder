@@ -83,12 +83,62 @@ a:visited {
   margin-inline: auto;
 }
 
+.logo-apertura {
+  --duracion: 2.4s;
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  overflow: hidden;
+  pointer-events: none;
+}
+.mostrar-intro .logo-apertura {
+  display: block;
+  animation: retirar-intro var(--duracion) step-end forwards;
+}
+.logo-apertura__mitad {
+  position: absolute;
+  inset: 0;
+  background: #0b1118 url("../assets/icons/logo.webp") center/min(100vw, 270vh) auto no-repeat;
+  animation: abrir-logo var(--duracion) cubic-bezier(0.22, 0.61, 0.36, 1) both;
+}
+.logo-apertura__mitad--superior {
+  clip-path: inset(0 0 50% 0);
+  --desplazamiento: -50%;
+}
+.logo-apertura__mitad--inferior {
+  clip-path: inset(50% 0 0 0);
+  --desplazamiento: 50%;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mostrar-intro .logo-apertura {
+    display: none;
+  }
+}
+
+@keyframes abrir-logo {
+  0%, 25% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(var(--desplazamiento));
+  }
+}
+@keyframes retirar-intro {
+  from {
+    visibility: visible;
+  }
+  to {
+    visibility: hidden;
+  }
+}
 .contenido1_section {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 1rem;
-  padding: 20px;
+  padding: 0.75rem;
+  overflow-wrap: anywhere;
   margin-bottom: 20px;
 }
 .contenido1_section figure {
@@ -102,6 +152,11 @@ a:visited {
   text-align: center;
   list-style: none;
 }
+@media (min-width: 768px) {
+  .contenido1_section {
+    padding: 1.25rem;
+  }
+}
 
 .navbar_cafe {
   padding: 1rem 1.25rem;
@@ -109,7 +164,7 @@ a:visited {
   border-bottom: 1px solid #294052;
 }
 .navbar_cafe .marca {
-  max-width: 55%;
+  max-width: min(55%, 10rem);
 }
 .navbar_cafe .navbar-nav {
   gap: 0.5rem;
@@ -118,6 +173,8 @@ a:visited {
   color: #ff7a18;
   font-size: 1.1rem;
   padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  transition: color 180ms ease, background-color 180ms ease;
 }
 .navbar_cafe .nav-link:visited {
   color: #ff7a18;
@@ -125,7 +182,16 @@ a:visited {
 .navbar_cafe .nav-link:hover, .navbar_cafe .nav-link:focus-visible, .navbar_cafe .nav-link.active {
   color: #38dbf8;
 }
-.navbar_cafe .navbar-toggler:focus-visible {
+.navbar_cafe .nav-link:hover, .navbar_cafe .nav-link:focus-visible {
+  background-color: #294052;
+}
+@media (prefers-reduced-motion: reduce) {
+  .navbar_cafe .nav-link {
+    transition: none;
+  }
+}
+
+.navbar-toggler:focus-visible {
   outline: 3px solid #38dbf8;
 }
 
@@ -262,7 +328,7 @@ footer {
 }
 @media (min-width: 1024px) {
   .inicio_grid {
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     grid-template-areas: "bienvenida descubre";
   }
   .menu_grid {
@@ -281,7 +347,7 @@ footer {
     align-items: start;
   }
   .sn_grid {
-    grid-template-columns: 2fr 1fr;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
     grid-template-areas: "historia filosofia";
     align-items: center;
   }
@@ -316,8 +382,7 @@ footer {
   width: 12%;
 }
 
-.tarjeta_cafe,
-.modal_cafe {
+.tarjeta_cafe, .modal_cafe {
   background-color: #013f7c;
   color: #38dbf8;
   border: 1px solid #294052;
@@ -348,5 +413,3 @@ footer {
 .btn_cafe:active {
   background: #fccba8;
 }
-
-/*# sourceMappingURL=main.css.map */
