@@ -19,6 +19,8 @@
 // Los colores, la fuente y los anchos están en utilities/_variables.scss.
 
 // Extend
+// En components/_cards.scss, .tarjeta_cafe y .modal_cafe usan @extend
+// %superficie_cafe para compartir el fondo, el color del texto y los bordes.
 
 // Mixins
 // layout/_grillas.scss usa el mixin desde de utilities/_mixins.scss.
