@@ -5,8 +5,10 @@ Proyecto de una cafetería ficticia para el curso de Desarrollo Web de Coderhous
 ## Sitio publicado
 
 Podés visitar el proyecto en GitHub Pages:
-
 https://alvaroansin.github.io/Cafe-Coder/
+
+## Screnshots
+https://prnt.sc/sVJtze845Y8W
 
 ## Páginas del sitio
 
