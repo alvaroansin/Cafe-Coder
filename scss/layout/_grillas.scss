@@ -1,6 +1,8 @@
 @use "../utilities/variables" as v;
 @use "../utilities/mixins.scss" as m;
 
+$espacio-grilla: 1rem;
+
 
 .inicio_grid,
 .menu_grid,
@@ -9,11 +11,11 @@
 .contacto_grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    gap: 1.5rem;
+    gap: $espacio-grilla * 1.5;
     width: 100%;
     max-width: 80rem;
     margin-inline: auto;
-    padding: 1rem;
+    padding: $espacio-grilla;
 
     >section {
         min-width: 0;
@@ -145,7 +147,7 @@
 
 @include m.desde(v.$ancho-escritorio) {
     .inicio_grid {
-        grid-template-columns: 2fr 1fr;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
         grid-template-areas: "bienvenida descubre";
     }
 
@@ -172,7 +174,7 @@
     }
 
     .sn_grid {
-        grid-template-columns: 2fr 1fr;
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
         grid-template-areas: "historia filosofia";
         align-items: center;
     }

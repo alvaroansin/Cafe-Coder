@@ -1,16 +1,20 @@
 @use "../utilities/variables" as v;
 
 
-.tarjeta_cafe,
-.modal_cafe {
+%superficie_cafe {
     background-color: v.$color-tarjeta;
     color: v.$color-texto;
     border: 1px solid v.$color-borde;
     border-radius: v.$radio-componentes;
 }
 
+.modal_cafe {
+    @extend %superficie_cafe;
+}
 
 .tarjeta_cafe {
+    @extend %superficie_cafe;
+
     h2 {
         color: v.$color-acento;
     }
