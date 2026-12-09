@@ -70,7 +70,7 @@ a {
 }
 a:link {
   font-size: 1.5rem;
-  color: #000000;
+  color: #38dbf8;
 }
 a:visited {
   color: #38dbf8;
@@ -271,16 +271,19 @@ footer {
 }
 
 .contacto_grid {
+  max-width: none;
   grid-template-areas: "presentacion" "datos";
   align-content: start;
 }
 
-.contacto_presentacion {
-  grid-area: presentacion;
+.contacto_presentacion .img_responsive {
+  width: 100%;
+  max-width: 42rem;
 }
 
 .contacto_datos {
   grid-area: datos;
+  text-align: center;
 }
 
 .envios_grid {
@@ -305,12 +308,19 @@ footer {
 }
 
 .sn_grid {
+  max-width: none;
   grid-template-areas: "historia" "filosofia";
   align-content: start;
+  text-align: center;
 }
 
 .sn_historia {
   grid-area: historia;
+}
+
+.sn_historia .img_responsive {
+  width: 100%;
+  max-width: 42rem;
 }
 
 .sn_filosofia {
@@ -340,6 +350,7 @@ footer {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas: "presentacion datos";
     align-items: center;
+    align-content: center;
   }
   .envios_grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -347,9 +358,10 @@ footer {
     align-items: start;
   }
   .sn_grid {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas: "historia filosofia";
     align-items: center;
+    align-content: center;
   }
 }
 .menu_cabecera {
@@ -413,3 +425,5 @@ footer {
 .btn_cafe:active {
   background: #fccba8;
 }
+
+/*# sourceMappingURL=main.css.map */

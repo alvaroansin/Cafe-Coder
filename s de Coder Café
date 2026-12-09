@@ -1,0 +1,24 @@
+ README.md                                    |   7 [32m+[m[31m-[m
+ css/main.css                                 | 352 [32m+++++++++++++++++++++[m
+ css/main.css.map                             |   1 [32m+[m
+ css/styles.css                               | 450 [32m+++++++++++++++[m[31m------------[m
+ index.html                                   |   2 [32m+[m[31m-[m
+ package.json                                 |  20 [32m++[m
+ pages/contacto.html                          |   2 [32m+[m[31m-[m
+ pages/envios.html                            |   2 [32m+[m[31m-[m
+ pages/menu.html                              |   2 [32m+[m[31m-[m
+ pages/sobrenosotros.html                     |   2 [32m+[m[31m-[m
+ scss/base/_tipografia.scss                   |  12 [32m+[m[31m-[m
+ scss/components/_buttons.scss                |  24 [32m++[m
+ scss/components/_cards.scss                  |  22 [32m++[m
+ scss/components/_carrusel.scss               |  23 [32m++[m
+ scss/components/_imagenes.scss               |   6 [32m+[m
+ scss/components/_secciones.scss              |  21 [32m++[m
+ scss/layout/_footer.scss                     |   3 [32m+[m[31m-[m
+ scss/layout/_grillas.scss                    |   2 [32m+[m[31m-[m
+ scss/layout/_header.scss                     |   4 [32m+[m[31m-[m
+ scss/layout/_nav.scss                        |  24 [32m+[m[31m-[m
+ scss/main.scss                               |  16 [32m+[m[31m-[m
+ scss/utilities/{mixins.scss => _mixins.scss} |   0
+ scss/utilities/_variables.scss               |   1 [32m+[m
+ 23 files changed, 763 insertions(+), 235 deletions(-)

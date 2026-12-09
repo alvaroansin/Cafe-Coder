@@ -69,6 +69,7 @@ $espacio-grilla: 1rem;
 
 
 .contacto_grid {
+    max-width: none;
     grid-template-areas:
         "presentacion"
         "datos";
@@ -76,13 +77,15 @@ $espacio-grilla: 1rem;
 }
 
 
-.contacto_presentacion {
-    grid-area: presentacion;
+.contacto_presentacion .img_responsive {
+    width: 100%;
+    max-width: 42rem;
 }
 
 
 .contacto_datos {
     grid-area: datos;
+    text-align: center;
 }
 
 
@@ -117,10 +120,12 @@ $espacio-grilla: 1rem;
 
 
 .sn_grid {
+    max-width: none;
     grid-template-areas:
         "historia"
         "filosofia";
     align-content: start;
+    text-align: center;
 }
 
 
@@ -128,6 +133,10 @@ $espacio-grilla: 1rem;
     grid-area: historia;
 }
 
+.sn_historia .img_responsive {
+    width: 100%;
+    max-width: 42rem;
+}
 
 .sn_filosofia {
     grid-area: filosofia;
@@ -160,10 +169,11 @@ $espacio-grilla: 1rem;
     }
 
     .contacto_grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-areas: "presentacion datos";
-        align-items: center;
-    }
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "presentacion datos";
+    align-items: center;
+    align-content: center;
+}
 
     .envios_grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -174,9 +184,10 @@ $espacio-grilla: 1rem;
     }
 
     .sn_grid {
-        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-        grid-template-areas: "historia filosofia";
-        align-items: center;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "historia filosofia";
+    align-items: center;
+    align-content: center;
     }
 }
 
