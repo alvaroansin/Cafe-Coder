@@ -233,17 +233,18 @@ a:visited {
 }
 
 .pasos_pedido {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
   padding: 0;
   list-style: none;
   width: 100%;
 }
 .pasos_pedido li {
-  padding: 1rem;
+  padding: 1.5rem;
   border: 1px solid #ff7a18;
   border-radius: 1rem;
+  text-align: center;
 }
 .pasos_pedido li h3 {
   color: #ff7a18;
@@ -252,6 +253,11 @@ a:visited {
 .pasos_pedido li p {
   font-size: 1rem;
   line-height: 1.6;
+}
+@media (min-width: 1024px) {
+  .pasos_pedido {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .envios_preguntas details {
@@ -269,6 +275,38 @@ a:visited {
 .envios_preguntas details[open] summary {
   color: #ff7a18;
   margin-bottom: 1rem;
+}
+
+.descubre_inicio {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .descubre_inicio {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.tarjeta_inicio {
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+.tarjeta_inicio img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+.tarjeta_inicio .btn_cafe {
+  margin-top: auto;
+  align-self: center;
+}
+
+.inicio_grid > section:first-child {
+  padding-inline: 0;
+  text-align: center;
 }
 
 .navbar_cafe {
@@ -430,6 +468,15 @@ footer {
 
 .envios_presentacion {
   grid-area: presentacion;
+  text-align: center;
+  padding-inline: 0;
+}
+.envios_presentacion .img_responsive {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 1rem;
 }
 
 .envios_pasos {
@@ -442,6 +489,15 @@ footer {
 
 .envios_pedidos {
   grid-area: pedidos;
+}
+
+.envios_coste,
+.envios_pedidos {
+  border: 1px solid #ff7a18;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  justify-content: center;
 }
 
 .sn_grid {
@@ -475,8 +531,9 @@ footer {
 }
 @media (min-width: 1024px) {
   .inicio_grid {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-    grid-template-areas: "bienvenida descubre" "especialidades especialidades" "experiencia experiencia";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "bienvenida" "descubre" "especialidades" "experiencia";
+    align-items: stretch;
   }
   .menu_grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -491,8 +548,8 @@ footer {
   }
   .envios_grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "presentacion pasos" "coste pedidos" "ventajas ventajas" "preguntas preguntas";
-    align-items: start;
+    grid-template-areas: "presentacion presentacion" "pasos pasos" "coste pedidos" "ventajas ventajas" "preguntas preguntas";
+    align-items: stretch;
   }
   .sn_grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -517,12 +574,13 @@ footer {
 
 .carrusel_cafe {
   width: 100%;
-  max-width: 38rem;
+  max-width: 100%;
   overflow: hidden;
   border-radius: 1rem;
   border: 1px solid #294052;
 }
 .carrusel_cafe .carousel-item img {
+  width: 100%;
   aspect-ratio: 3/2;
   height: auto;
   object-fit: contain;
@@ -531,7 +589,7 @@ footer {
 .carrusel_cafe .carousel-control-prev,
 .carrusel_cafe .carousel-control-next {
   background-color: rgba(11, 17, 24, 0.5019607843);
-  width: 12%;
+  width: 8%;
 }
 
 .tarjeta_cafe, .modal_cafe, .destacado_cafe {

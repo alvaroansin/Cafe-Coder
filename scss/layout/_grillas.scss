@@ -124,6 +124,16 @@ $espacio-grilla: 1rem;
 
 .envios_presentacion {
     grid-area: presentacion;
+    text-align: center;
+    padding-inline: 0;
+
+    .img_responsive {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        border-radius: v.$radio-componentes;
+    }
 }
 
 .envios_pasos {
@@ -136,6 +146,15 @@ $espacio-grilla: 1rem;
 
 .envios_pedidos {
     grid-area: pedidos;
+}
+
+.envios_coste,
+.envios_pedidos {
+    border: 1px solid v.$color-acento;
+    border-radius: v.$radio-componentes;
+    padding: 1.5rem;
+    text-align: center;
+    justify-content: center;
 }
 
 .sn_grid {
@@ -172,11 +191,13 @@ $espacio-grilla: 1rem;
 
 @include m.desde(v.$ancho-escritorio) {
     .inicio_grid {
-        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-        grid-template-areas:
-             "bienvenida descubre"
-             "especialidades especialidades"
-             "experiencia experiencia";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "bienvenida"
+        "descubre"
+        "especialidades"
+        "experiencia";
+    align-items: stretch;
 }
 
     .menu_grid {
@@ -199,11 +220,12 @@ $espacio-grilla: 1rem;
     grid-template-columns: repeat(2, minmax(0, 1fr));
 
     grid-template-areas:
-        "presentacion pasos"
+        "presentacion presentacion"
+        "pasos pasos"
         "coste pedidos"
         "ventajas ventajas"
         "preguntas preguntas";
-    align-items: start;
+    align-items: stretch;
 }
 
     .sn_grid {

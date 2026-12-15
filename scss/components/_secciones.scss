@@ -93,25 +93,32 @@
     }
 }
 .pasos_pedido {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
     padding: 0;
     list-style: none;
     width: 100%;
 
     li {
-        padding: 1rem;
+        padding: 1.5rem;
         border: 1px solid v.$color-acento;
         border-radius: v.$radio-componentes;
+        text-align: center;
+
         h3 {
             color: v.$color-acento;
             font-size: 1.25rem;
         }
+
         p {
             font-size: 1rem;
             line-height: 1.6;
         }
+    }
+
+    @include m.desde(v.$ancho-escritorio) {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 
@@ -133,5 +140,39 @@
                 margin-bottom: 1rem;
             }
         }
+    }
+}
+.descubre_inicio {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+
+    @include m.desde(v.$ancho-tablet) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.tarjeta_inicio {
+    align-items: center;
+    text-align: center;
+    height: 100%;
+
+    img {
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        border-radius: v.$radio-componentes;
+    }
+
+    .btn_cafe {
+        margin-top: auto;
+        align-self: center;
+    }
+}
+
+.inicio_grid {
+    > section:first-child {
+        padding-inline: 0;
+        text-align: center;
     }
 }
