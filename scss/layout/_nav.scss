@@ -40,12 +40,11 @@
             transition: none;
         }
     }
-}   
+}
 
-    .navbar-toggler:focus-visible {
-        outline: 3px solid v.$color-texto;
-    }
-
+.navbar-toggler:focus-visible {
+    outline: 3px solid v.$color-texto;
+}
 
 .marca_logo {
     display: block;

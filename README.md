@@ -160,7 +160,7 @@ npm install
 Compilar los archivos SCSS:
 
 ```bash
-npx sass scss/main.scss css/main.css
+npm run build
 ```
 
 Finalmente, abrir el archivo `index.html` en el navegador o utilizar la extensión Live Server de Visual Studio Code.
