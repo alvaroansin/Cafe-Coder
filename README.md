@@ -14,7 +14,7 @@ https://alvaroansin.github.io/Cafe-Coder/
 
 ## 📸 Screenshots
 
-https://prnt.sc/zEyJXQ76uST3
+https://prnt.sc/vWsLD_vL30sd
 
 ## 📄 Páginas del sitio
 

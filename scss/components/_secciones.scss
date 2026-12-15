@@ -24,7 +24,7 @@
     }
 
     @include m.desde(v.$ancho-tablet) {
-    padding: 1.25rem;
+        padding: 1.25rem;
     }
 }
 .bloque_ampliado {

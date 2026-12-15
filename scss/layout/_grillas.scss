@@ -54,7 +54,7 @@ $espacio-grilla: 1rem;
         "desayunos"
         "bebidas"
         "recomendacion";
-        align-content: start;
+    align-content: start;
 }
 
 .menu_cabecera {
@@ -221,13 +221,13 @@ $espacio-grilla: 1rem;
 }
 
     .menu_grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-areas:
-        "cabecera cabecera cabecera"
-        "cafes desayunos bebidas"
-        "recomendacion recomendacion recomendacion";
-    align-items: stretch;
-}
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "cabecera cabecera cabecera"
+            "cafes desayunos bebidas"
+            "recomendacion recomendacion recomendacion";
+        align-items: stretch;
+    }
 
     .contacto_grid {
     grid-template-columns: minmax(0, 1fr);

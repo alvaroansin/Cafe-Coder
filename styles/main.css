@@ -860,10 +860,16 @@ footer {
   background-color: #0b1118;
   border-color: #ff7a18;
   height: 100%;
+  width: 100%;
+  min-width: 0;
   overflow: hidden;
 }
 .tarjeta_cafe .foto_menu {
+  display: block;
   width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  height: auto;
   aspect-ratio: 16/10;
   object-fit: cover;
   border-radius: 1rem;
