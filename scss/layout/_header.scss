@@ -3,9 +3,12 @@
     min-width: 0;
     margin-bottom: 0;
     text-align: center;
+    padding-inline: 0;
 
     .img_responsive {
         width: 100%;
-        max-width: 22rem;
+        max-width: 100%;
+        height: auto;
+        border-radius: 1rem;
     }
 }
