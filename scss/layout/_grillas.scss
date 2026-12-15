@@ -47,8 +47,6 @@ $espacio-grilla: 1rem;
     grid-area: experiencia;
 }
 
-
-
 .menu_grid {
     grid-template-areas:
         "cabecera"
@@ -67,35 +65,49 @@ $espacio-grilla: 1rem;
     grid-area: recomendacion;
 }
 
-
 .menu_cafes {
     grid-area: cafes;
 }
 
-
-
 .menu_desayunos {
     grid-area: desayunos;
 }
-
 
 .menu_bebidas {
     grid-area: bebidas;
 }
 
 .contacto_grid {
-    max-width: none;
+    max-width: 80rem;
+
     grid-template-areas:
         "presentacion"
-        "datos";
+        "datos"
+        "visita"
+        "consultas";
+
     align-content: start;
 }
 
-.contacto_presentacion .img_responsive {
-    width: 100%;
-    max-width: 42rem;
+.contacto_presentacion {
+    grid-area: presentacion;
 }
 
+.contacto_visita {
+    grid-area: visita;
+}
+
+.contacto_consultas {
+    grid-area: consultas;
+}
+
+.contacto_presentacion .img_responsive {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    border-radius: v.$radio-componentes;
+}
 
 .contacto_datos {
     grid-area: datos;
@@ -120,7 +132,6 @@ $espacio-grilla: 1rem;
 .envios_preguntas {
     grid-area: preguntas;
 }
-
 
 .envios_presentacion {
     grid-area: presentacion;
@@ -210,10 +221,16 @@ $espacio-grilla: 1rem;
 }
 
     .contacto_grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "presentacion datos";
-    align-items: center;
-    align-content: center;
+    grid-template-columns: minmax(0, 1fr);
+
+    grid-template-areas:
+        "presentacion"
+        "datos"
+        "visita"
+        "consultas";
+
+    align-items: start;
+    align-content: start;
 }
 
     .envios_grid {

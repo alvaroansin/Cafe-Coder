@@ -309,6 +309,104 @@ a:visited {
   text-align: center;
 }
 
+.contacto_grid h2,
+.contacto_grid h3 {
+  color: #ff7a18;
+}
+.contacto_grid p {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.contacto_grid .contacto_presentacion {
+  text-align: center;
+}
+.contacto_grid .contacto_presentacion p {
+  max-width: 65rem;
+}
+.contacto_grid .contacto_tarjetas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+  font-style: inherit;
+  margin: 0;
+}
+@media (min-width: 768px) {
+  .contacto_grid .contacto_tarjetas {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .contacto_grid .contacto_tarjetas {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.contacto_grid .contacto_tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  min-width: 0;
+  background-color: #013f7c;
+  border: 1px solid #294052;
+  border-radius: 1rem;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.contacto_grid .contacto_tarjeta a {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  margin-top: auto;
+}
+.contacto_grid .contacto_tarjeta:hover {
+  transform: translateY(-4px);
+  border-color: #ff7a18;
+}
+.contacto_grid .contacto_visita {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem;
+  padding: 1.5rem;
+  border: 1px solid #294052;
+  border-radius: 1rem;
+}
+.contacto_grid .contacto_visita figure {
+  margin: 0;
+  min-width: 0;
+}
+.contacto_grid .contacto_visita figure img {
+  width: 100%;
+  max-width: none;
+  height: auto;
+  border-radius: 1rem;
+}
+.contacto_grid .contacto_visita article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  min-width: 0;
+}
+@media (min-width: 768px) {
+  .contacto_grid .contacto_visita {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.contacto_grid .contacto_consultas {
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contacto_grid .contacto_tarjeta {
+    transition: none;
+  }
+  .contacto_grid .contacto_tarjeta:hover {
+    transform: none;
+  }
+}
 .navbar_cafe {
   padding: 1rem 1.25rem;
   gap: 1rem;
@@ -438,14 +536,29 @@ footer {
 }
 
 .contacto_grid {
-  max-width: none;
-  grid-template-areas: "presentacion" "datos";
+  max-width: 80rem;
+  grid-template-areas: "presentacion" "datos" "visita" "consultas";
   align-content: start;
 }
 
+.contacto_presentacion {
+  grid-area: presentacion;
+}
+
+.contacto_visita {
+  grid-area: visita;
+}
+
+.contacto_consultas {
+  grid-area: consultas;
+}
+
 .contacto_presentacion .img_responsive {
+  display: block;
   width: 100%;
-  max-width: 42rem;
+  max-width: none;
+  height: auto;
+  border-radius: 1rem;
 }
 
 .contacto_datos {
@@ -541,10 +654,10 @@ footer {
     align-items: stretch;
   }
   .contacto_grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "presentacion datos";
-    align-items: center;
-    align-content: center;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "presentacion" "datos" "visita" "consultas";
+    align-items: start;
+    align-content: start;
   }
   .envios_grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -687,6 +800,26 @@ footer {
 }
 .btn_cafe:active {
   background: #fccba8;
+}
+
+a.btn_cafe {
+  color: #000;
+}
+a.btn_cafe:link, a.btn_cafe:visited, a.btn_cafe:hover, a.btn_cafe:focus, a.btn_cafe:active {
+  color: #000;
+}
+
+.btn_cafe.direccion_cafe {
+  background-color: #ff7a18;
+  color: #000;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.5;
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.375rem;
+  max-width: 100%;
+  white-space: normal;
+  cursor: default;
 }
 
 /*# sourceMappingURL=main.css.map */

@@ -21,4 +21,29 @@
     &:active {
         background: v.$color-acento-activo;
     }
+
+}
+    a.btn_cafe {
+    color: #000;
+
+    &:link,
+    &:visited,
+    &:hover,
+    &:focus,
+    &:active {
+        color: #000;
+    }
+}
+
+.btn_cafe.direccion_cafe {
+    background-color: v.$color-acento;
+    color: #000;
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.5;
+    padding: 0.375rem 0.75rem;
+    border-radius: 0.375rem;
+    max-width: 100%;
+    white-space: normal;
+    cursor: default;
 }
