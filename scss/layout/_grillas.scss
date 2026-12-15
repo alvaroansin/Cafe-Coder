@@ -28,15 +28,25 @@ $espacio-grilla: 1rem;
 .inicio_grid {
     grid-template-areas:
         "bienvenida"
-        "descubre";
+        "descubre"
+        "especialidades"
+        "experiencia";
 
-        >section:nth-child(1) {
-            grid-area: bienvenida;
-        }
+    > section:nth-child(1) {
+        grid-area: bienvenida;
+    }
 
-        >section:nth-child(2) {
-            grid-area: descubre;
-        }
+    > section:nth-child(2) {
+        grid-area: descubre;
+    }
+}
+
+.especialidades_inicio {
+    grid-area: especialidades;
+}
+
+.experiencia_inicio {
+    grid-area: experiencia;
 }
 
 
@@ -157,8 +167,11 @@ $espacio-grilla: 1rem;
 @include m.desde(v.$ancho-escritorio) {
     .inicio_grid {
         grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-        grid-template-areas: "bienvenida descubre";
-    }
+        grid-template-areas:
+        "bienvenida descubre"
+        "especialidades especialidades"
+        "experiencia experiencia";
+}
 
     .menu_grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));

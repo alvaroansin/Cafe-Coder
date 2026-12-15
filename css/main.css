@@ -54,6 +54,16 @@ h1 {
   font-size: clamp(2rem, 6vw, 3rem);
   overflow-wrap: anywhere;
   text-align: center;
+  color: #ff7a18;
+}
+h1::after {
+  content: "";
+  display: block;
+  width: 5rem;
+  height: 0.2rem;
+  background-color: #ff7a18;
+  margin: 0.75rem auto;
+  border-radius: 1rem;
 }
 
 .SecundarioH2 {
@@ -158,6 +168,70 @@ a:visited {
   }
 }
 
+.bloque_ampliado {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: #0b1118;
+  border: 1px solid #294052;
+  border-radius: 1rem;
+  min-width: 0;
+}
+.bloque_ampliado h2,
+.bloque_ampliado h3 {
+  color: #ff7a18;
+}
+.bloque_ampliado p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.bloque_ampliado img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+}
+.bloque_ampliado figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.bloque_dividido {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem;
+}
+.bloque_dividido article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+  min-width: 0;
+}
+@media (min-width: 768px) {
+  .bloque_dividido {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.grilla_destacados {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+@media (min-width: 768px) {
+  .grilla_destacados {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .grilla_destacados {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 .navbar_cafe {
   padding: 1rem 1.25rem;
   gap: 1rem;
@@ -244,13 +318,21 @@ footer {
 }
 
 .inicio_grid {
-  grid-template-areas: "bienvenida" "descubre";
+  grid-template-areas: "bienvenida" "descubre" "especialidades" "experiencia";
 }
 .inicio_grid > section:nth-child(1) {
   grid-area: bienvenida;
 }
 .inicio_grid > section:nth-child(2) {
   grid-area: descubre;
+}
+
+.especialidades_inicio {
+  grid-area: especialidades;
+}
+
+.experiencia_inicio {
+  grid-area: experiencia;
 }
 
 .menu_grid {
@@ -339,7 +421,7 @@ footer {
 @media (min-width: 1024px) {
   .inicio_grid {
     grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-    grid-template-areas: "bienvenida descubre";
+    grid-template-areas: "bienvenida descubre" "especialidades especialidades" "experiencia experiencia";
   }
   .menu_grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -394,13 +476,52 @@ footer {
   width: 12%;
 }
 
-.tarjeta_cafe, .modal_cafe {
+.tarjeta_cafe, .modal_cafe, .destacado_cafe {
   background-color: #013f7c;
   color: #38dbf8;
   border: 1px solid #294052;
   border-radius: 1rem;
 }
 
+.destacado_cafe {
+  background-color: #0b1118;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  text-align: center;
+  min-width: 0;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.destacado_cafe img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+.destacado_cafe h3 {
+  color: #ff7a18;
+}
+.destacado_cafe p {
+  line-height: 1.6;
+}
+.destacado_cafe .btn_cafe {
+  margin-top: auto;
+}
+.destacado_cafe:hover {
+  transform: translateY(-4px);
+  border-color: #ff7a18;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .destacado_cafe {
+    transition: none;
+  }
+  .destacado_cafe:hover {
+    transform: none;
+  }
+}
 .tarjeta_cafe h2 {
   color: #ff7a18;
 }

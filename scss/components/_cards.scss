@@ -7,6 +7,55 @@
     border: 1px solid v.$color-borde;
     border-radius: v.$radio-componentes;
 }
+.destacado_cafe {
+    @extend %superficie_cafe;
+
+    background-color: v.$color-fondo;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    text-align: center;
+    min-width: 0;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+
+    img {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        border-radius: v.$radio-componentes;
+    }
+
+    h3 {
+        color: v.$color-acento;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    .btn_cafe {
+        margin-top: auto;
+    }
+
+    &:hover {
+        transform: translateY(-4px);
+        border-color: v.$color-acento;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .destacado_cafe {
+        transition: none;
+
+        &:hover {
+            transform: none;
+        }
+    }
+}
 
 .modal_cafe {
     @extend %superficie_cafe;
