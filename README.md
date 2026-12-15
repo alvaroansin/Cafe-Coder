@@ -124,7 +124,7 @@ Cafe-Coder/
 ├── assets/
 │   ├── icons/
 │   └── images/
-├── css/
+├── styles/
 │   ├── main.css
 │   └── main.css.map
 ├── scss/
@@ -177,7 +177,7 @@ Este proyecto representa no solo el resultado final del curso, sino también tod
 
 ## 🙏 Agradecimientos
 
-Quiero agradecer especialmente a los profesores ** Abril Aiello y José Alvarez ** por su dedicación, paciencia y acompañamiento durante todo el curso.
+Quiero agradecer especialmente a los profesores **Abril Aiello y José Alvarez** por su dedicación, paciencia y acompañamiento durante todo el curso.
 
 Gracias por compartir sus conocimientos, por las correcciones, las recomendaciones y por ayudarnos a mejorar en cada entrega.
 

@@ -1,24 +1,25 @@
+
 {
-  "name": "cafeteria",
-  "version": "1.0.0",
-  "description": "Proyecto de una cafetería ficticia desarrollado para el curso de Desarrollo Web de Coderhouse.",
-  "homepage": "https://github.com/alvaroansin/Cafe-Coder#readme",
-  "bugs": {
-    "url": "https://github.com/alvaroansin/Cafe-Coder/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/alvaroansin/Cafe-Coder.git"
-  },
-  "license": "ISC",
-  "author": "Alvaro Ansin",
-  "type": "commonjs",
-  "scripts": {
-    "build": "sass scss/main.scss css/main.css",
-    "watch": "sass --watch scss/main.scss:css/main.css",
-    "test": "sass scss/main.scss css/main.css"
-  },
-  "devDependencies": {
-    "sass": "^1.108.2"
-  }
+    "name": "cafeteria",
+    "version": "1.0.0",
+    "description": "Proyecto de una cafetería ficticia desarrollado para el curso de Desarrollo Web de Coderhouse.",
+    "homepage": "https://github.com/alvaroansin/Cafe-Coder#readme",
+    "bugs": {
+        "url": "https://github.com/alvaroansin/Cafe-Coder/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/alvaroansin/Cafe-Coder.git"
+    },
+    "license": "ISC",
+    "author": "Alvaro Ansin",
+    "type": "commonjs",
+    "scripts": {
+        "build": "sass scss/main.scss styles/main.css",
+        "watch": "sass --watch scss/main.scss:styles/main.css",
+        "test": "sass scss/main.scss styles/main.css"
+    },
+    "devDependencies": {
+        "sass": "^1.108.2"
+    }
 }

@@ -1,4 +1,4 @@
-@mixin desde($ancho){
+@mixin desde($ancho) {
     @media (min-width: $ancho) {
         @content;
     }

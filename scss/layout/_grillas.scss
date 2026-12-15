@@ -209,16 +209,17 @@ $espacio-grilla: 1rem;
     }
 }
 
+
 @include m.desde(v.$ancho-escritorio) {
     .inicio_grid {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas:
-        "bienvenida"
-        "descubre"
-        "especialidades"
-        "experiencia";
-    align-items: stretch;
-}
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "bienvenida"
+            "descubre"
+            "especialidades"
+            "experiencia";
+        align-items: stretch;
+    }
 
     .menu_grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -230,38 +231,34 @@ $espacio-grilla: 1rem;
     }
 
     .contacto_grid {
-    grid-template-columns: minmax(0, 1fr);
-
-    grid-template-areas:
-        "presentacion"
-        "datos"
-        "visita"
-        "consultas";
-
-    align-items: start;
-    align-content: start;
-}
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "presentacion"
+            "datos"
+            "visita"
+            "consultas";
+        align-items: start;
+        align-content: start;
+    }
 
     .envios_grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    grid-template-areas:
-        "presentacion presentacion"
-        "pasos pasos"
-        "coste pedidos"
-        "ventajas ventajas"
-        "preguntas preguntas";
-    align-items: stretch;
-}
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "presentacion presentacion"
+            "pasos pasos"
+            "coste pedidos"
+            "ventajas ventajas"
+            "preguntas preguntas";
+        align-items: stretch;
+    }
 
     .sn_grid {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-areas:
-        "historia"
-        "filosofia"
-        "invitacion";
-    align-items: stretch;
-    align-content: start;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "historia"
+            "filosofia"
+            "invitacion";
+        align-items: stretch;
+        align-content: start;
+    }
 }
-}
-
