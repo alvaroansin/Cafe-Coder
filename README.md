@@ -8,9 +8,10 @@ Este proyecto refleja mi evolución durante el curso, aplicando los conocimiento
 
 ## 🌐 Sitio publicado
 
-Podés visitar el proyecto a través de GitHub Pages:
+El proyecto está disponible en las siguientes plataformas:
 
-https://alvaroansin.github.io/Cafe-Coder/
+- **Vercel:** https://cafecoder.vercel.app
+- **GitHub Pages:** https://alvaroansin.github.io/Cafe-Coder/
 
 ## 📸 Screenshots
 
