@@ -64,12 +64,41 @@
 .tarjeta_cafe {
     @extend %superficie_cafe;
 
+    background-color: v.$color-fondo;
+    border-color: v.$color-acento;
+    height: 100%;
+    overflow: hidden;
+
+    .foto_menu {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        border-radius: v.$radio-componentes;
+    }
+
     h2 {
         color: v.$color-acento;
+    }
+
+    p {
+        font-size: 1rem;
+        line-height: 1.7;
+    }
+
+    ul {
+        width: 100%;
+        padding: 0;
+        margin-top: auto;
     }
 
     li {
         font-size: 1.1rem;
         line-height: 1.9;
+        padding: 0.75rem 0;
+        border-bottom: 1px solid v.$color-borde;
+
+        &:last-child {
+            border-bottom: none;
+        }
     }
 }

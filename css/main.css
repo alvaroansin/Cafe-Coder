@@ -336,8 +336,16 @@ footer {
 }
 
 .menu_grid {
-  grid-template-areas: "cabecera" "cafes" "desayunos" "bebidas";
+  grid-template-areas: "cabecera" "cafes" "desayunos" "bebidas" "recomendacion";
   align-content: start;
+}
+
+.menu_cabecera {
+  grid-area: cabecera;
+}
+
+.menu_recomendacion {
+  grid-area: recomendacion;
 }
 
 .menu_cafes {
@@ -425,8 +433,8 @@ footer {
   }
   .menu_grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-areas: "cabecera cabecera cabecera" "cafes desayunos bebidas";
-    align-items: start;
+    grid-template-areas: "cabecera cabecera cabecera" "cafes desayunos bebidas" "recomendacion recomendacion recomendacion";
+    align-items: stretch;
   }
   .contacto_grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -522,12 +530,38 @@ footer {
     transform: none;
   }
 }
+.tarjeta_cafe {
+  background-color: #0b1118;
+  border-color: #ff7a18;
+  height: 100%;
+  overflow: hidden;
+}
+.tarjeta_cafe .foto_menu {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: 1rem;
+}
 .tarjeta_cafe h2 {
   color: #ff7a18;
+}
+.tarjeta_cafe p {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.tarjeta_cafe ul {
+  width: 100%;
+  padding: 0;
+  margin-top: auto;
 }
 .tarjeta_cafe li {
   font-size: 1.1rem;
   line-height: 1.9;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #294052;
+}
+.tarjeta_cafe li:last-child {
+  border-bottom: none;
 }
 
 .btn_cafe, .btn_cafe:visited {
