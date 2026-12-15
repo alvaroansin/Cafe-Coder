@@ -47,7 +47,7 @@ Para el diseño de Coder Café elegí una estética moderna inspirada en la tecn
 |---|---|---|
 | Fondo oscuro | `#0B1118` | Fondo principal |
 | Naranja | `#FF7A18` | Títulos, botones y elementos destacados |
-| Azul celeste | `#38BDF8` | Textos y elementos informativos |
+| Azul celeste | `#38DBF8` | Textos y elementos informativos |
 
 También desarrollé una identidad visual propia mediante imágenes personalizadas con el logotipo de Coder Café, incorporándolo en tazas, vasos, bolsas y uniformes.
 
@@ -177,7 +177,7 @@ Este proyecto representa no solo el resultado final del curso, sino también tod
 
 ## 🙏 Agradecimientos
 
-Quiero agradecer especialmente a los profesores **Abril y José** por su dedicación, paciencia y acompañamiento durante todo el curso.
+Quiero agradecer especialmente a los profesores ** Abril Aiello y José Alvarez ** por su dedicación, paciencia y acompañamiento durante todo el curso.
 
 Gracias por compartir sus conocimientos, por las correcciones, las recomendaciones y por ayudarnos a mejorar en cada entrega.
 
