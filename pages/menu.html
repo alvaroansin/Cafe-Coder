@@ -5,15 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-        crossorigin="anonymous">
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <link rel="stylesheet" href="../css/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption:ital@0;1&display=swap" rel="stylesheet">
     <title>Menú de cafés, desayunos y bebidas | Coder Café</title>
-    <meta name="description" content="Consulta el menú y los precios de Coder Café. Encuentra espresso, café con leche, tostadas, croissants, bocadillos y bebidas.">
+    <link rel="icon" type="image/webp" href="../assets/icons/favicon.ico">
+    <meta name="description"
+        content="Consulta el menú y los precios de Coder Café. Encuentra espresso, café con leche, tostadas, croissants, bocadillos y bebidas.">
+    <meta name="keywords"
+        content="menú Coder Café, espresso, café con leche, desayunos, tostadas, croissants, bocadillos, bebidas, precios">
 </head>
 
 <body>
@@ -53,7 +56,7 @@
             <h1>Menú de cafés, desayunos y bebidas</h1>
             <figure>
                 <img class="img_responsive" src="../assets/images/menu-cafes-desayunos-bebidas.webp"
-                     alt="Carta ilustrada de cafés, desayunos y bebidas de Coder Café">
+                    alt="Carta ilustrada de cafés, desayunos y bebidas de Coder Café">
             </figure>
             <p>
                 Descubre nuestra selección de cafés, desayunos
@@ -67,96 +70,83 @@
                 un momento con amigos o recargar energía mientras
                 trabajas en tus proyectos.
             </p>
-            <button type="button" class="btn btn_cafe" data-bs-toggle="modal" data-bs-target="#modalAlergenos">Consultar alérgenos</button>
+            <button type="button" class="btn btn_cafe" data-bs-toggle="modal" data-bs-target="#modalAlergenos">Consultar
+                alérgenos</button>
         </header>
 
         <section class="card tarjeta_cafe contenido1_section menu_cafes animate__animated animate__fadeIn">
+            <img class="foto_menu" src="../assets/images/cafe-especial.webp"
+                alt="Taza de café recién preparado de Coder Café" loading="lazy">
 
-        <img class="foto_menu"
-            src="../assets/images/cafe-especial.webp"
-            alt="Café recién preparado"
-            loading="lazy">
+            <h2>Cafés</h2>
+            <p>
+                Disfruta del aroma y la intensidad de nuestros
+                cafés. Diferentes preparaciones para quienes
+                buscan sabor, energía y una buena pausa.
+            </p>
+            <ul>
+                <li>Espresso — 1,50 €</li>
+                <li>Cortado — 1,70 €</li>
+                <li>Café con leche — 1,80 €</li>
+            </ul>
+        </section>
 
-        <h2>Cafés</h2>
-        <p>
-            Disfruta del aroma y la intensidad de nuestros
-            cafés. Diferentes preparaciones para quienes
-            buscan sabor, energía y una buena pausa.
-        </p>
-        <ul>
-            <li>Espresso — 1,50 €</li>
-            <li>Cortado — 1,70 €</li>
-            <li>Café con leche — 1,80 €</li>
-        </ul>
-
-    </section>
-
-    <section class="card tarjeta_cafe contenido1_section menu_desayunos animate__animated animate__fadeIn">
-
-        <img class="foto_menu"
-            src="../assets/images/desayuno-completo.webp"
-            alt="Desayuno acompañado de café"
-            loading="lazy">
-
-        <h2>Desayunos</h2>
-        <p>
-            Comienza el día con nuestras combinaciones
-            de tostadas, croissants y bocadillos.
-            El acompañamiento perfecto para tu café.
-        </p>
-        <ul>
-            <li>Tostada con tomate + café — 3,50 €</li>
-            <li>Croissant + café — 3,00 €</li>
-            <li>Bocadillo + café — 4,50 €</li>
-        </ul>
-
-    </section>
-
-    <section class="card tarjeta_cafe contenido1_section menu_bebidas animate__animated animate__fadeIn">
-
-        <img class="foto_menu"
-            src="../assets/images/bebidas-naturales.webp"
-            alt="Zumos y bebidas refrescantes"
-            loading="lazy">
-
-        <h2>Bebidas</h2>
-        <p>
-            Refresca tu momento favorito con nuestra
-            selección de bebidas y zumos naturales,
-            ideales para acompañar cualquier desayuno.
-        </p>
-        <ul>
-            <li>Agua — 1,20 €</li>
-            <li>Refresco — 2,00 €</li>
-            <li>Zumo natural — 2,50 €</li>
-        </ul>
-    </section>
-    <section class="menu_recomendacion bloque_ampliado bloque_dividido">
-
-        <figure>
-            <img src="../assets/images/recomendacion-barista.webp"
-                alt="Café con croissant servido en una mesa"
+        <section class="card tarjeta_cafe contenido1_section menu_desayunos animate__animated animate__fadeIn">
+            <img class="foto_menu" src="../assets/images/desayuno-completo.webp" alt="Desayuno acompañado de café"
                 loading="lazy">
-        </figure>
-        <article>
-            <h2>La recomendación del barista</h2>
+            <h2>Desayunos</h2>
             <p>
-                ¿No sabes qué elegir? Te recomendamos
-                acompañar tu café favorito con un croissant
-                o una de nuestras tostadas.
+                Comienza el día con nuestras combinaciones
+                de tostadas, croissants y bocadillos.
+                El acompañamiento perfecto para tu café.
             </p>
-            <p>
-                Una combinación sencilla y deliciosa
-                para comenzar el día o disfrutar de
-                un descanso durante tu jornada.
-            </p>
-            <a class="btn btn_cafe" href="./envios.html">
-                Descubre nuestros envíos
-            </a>
-        </article>
-    </section>
-    </main>
+            <ul>
+                <li>Tostada con tomate + café — 3,50 €</li>
+                <li>Croissant + café — 3,00 €</li>
+                <li>Bocadillo + café — 4,50 €</li>
+            </ul>
+        </section>
 
+        <section class="card tarjeta_cafe contenido1_section menu_bebidas animate__animated animate__fadeIn">
+
+            <img class="foto_menu" src="../assets/images/bebidas-naturales.webp" alt="Zumos y bebidas refrescantes"
+                loading="lazy">
+
+            <h2>Bebidas</h2>
+            <p>
+                Refresca tu momento favorito con nuestra
+                selección de bebidas y zumos naturales,
+                ideales para acompañar cualquier desayuno.
+            </p>
+            <ul>
+                <li>Agua — 1,20 €</li>
+                <li>Refresco — 2,00 €</li>
+                <li>Zumo natural — 2,50 €</li>
+            </ul>
+        </section>
+        <section class="menu_recomendacion bloque_ampliado bloque_dividido">
+            <figure>
+                <img src="../assets/images/recomendacion-barista.webp" alt="Café con croissant servido en una mesa"
+                    loading="lazy">
+            </figure>
+            <article>
+                <h2>La recomendación del barista</h2>
+                <p>
+                    ¿No sabes qué elegir? Te recomendamos
+                    acompañar tu café favorito con un croissant
+                    o una de nuestras tostadas.
+                </p>
+                <p>
+                    Una combinación sencilla y deliciosa
+                    para comenzar el día o disfrutar de
+                    un descanso durante tu jornada.
+                </p>
+                <a class="btn btn_cafe" href="./envios.html">
+                    Descubre nuestros envíos
+                </a>
+            </article>
+        </section>
+    </main>
     <div class="modal fade" id="modalAlergenos" tabindex="-1" aria-labelledby="tituloAlergenos" aria-hidden="true">
         <div class="modal-dialog modal-dialog-centered">
             <div class="modal-content modal_cafe">
@@ -166,7 +156,8 @@
                         aria-label="Cerrar"></button>
                 </div>
                 <div class="modal-body">
-                    <p>Antes de realizar tu pedido, consulta con nuestro personal los ingredientes y alérgenos de cada producto. Indícanos si tienes alguna alergia o intolerancia.</p>
+                    <p>Antes de realizar tu pedido, consulta con nuestro personal los ingredientes y alérgenos de cada
+                        producto. Indícanos si tienes alguna alergia o intolerancia.</p>
                     <p>La información específica de cada preparación debe confirmarse con el personal.</p>
                 </div>
                 <div class="modal-footer">
@@ -175,22 +166,20 @@
             </div>
         </div>
     </div>
-
     <footer>
-        Coder Café Copyright 2026
+        © 2026 Coder Café. Todos los derechos reservados.
         <div class="redes_sociales">
-            <a href="https://instagram.com/" aria-label="Instagram_Coder_Café">
-                <img src="../assets/icons/instagram.webp" alt="Instagram">
+            <a href="https://instagram.com/" aria-label="Instagram de Coder Café">
+                <img src="../assets/icons/instagram.webp" alt="Instagram" loading="lazy">
             </a>
-            <a href="https://facebook.com/" aria-label="Facebook_Coder_Café">
-                <img src="../assets/icons/facebook.webp" alt="Facebook">
+            <a href="https://facebook.com/" aria-label="Facebook de Coder Café">
+                <img src="../assets/icons/facebook.webp" alt="Facebook" loading="lazy">
             </a>
-            <a href="https://wa.me/34600000000" aria-label="WhatsApp_Coder_Café">
-                <img src="../assets/icons/whatsapp.webp" alt="WhatsApp">
+            <a href="https://wa.me/34600000000" aria-label="Contactar con Coder Café por WhatsApp">
+                <img src="../assets/icons/whatsapp.webp" alt="WhatsApp" loading="lazy">
             </a>
         </div>
     </footer>
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>

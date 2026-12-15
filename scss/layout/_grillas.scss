@@ -199,7 +199,7 @@ $espacio-grilla: 1rem;
     grid-area: invitacion;
 }
 
-@include m.desde (v.$ancho-tablet) {
+@include m.desde(v.$ancho-tablet) {
     .inicio_grid,
     .menu_grid,
     .sn_grid,

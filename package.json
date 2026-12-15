@@ -1,7 +1,7 @@
 {
   "name": "cafeteria",
   "version": "1.0.0",
-  "description": "Proyecto de una cafetería ficticia para el curso de Desarrollo Web de Coderhouse. La idea es ir aplicando lo que voy aprendiendo de HTML y CSS para darle forma al sitio.",
+  "description": "Proyecto de una cafetería ficticia desarrollado para el curso de Desarrollo Web de Coderhouse.",
   "homepage": "https://github.com/alvaroansin/Cafe-Coder#readme",
   "bugs": {
     "url": "https://github.com/alvaroansin/Cafe-Coder/issues"
@@ -11,11 +11,12 @@
     "url": "git+https://github.com/alvaroansin/Cafe-Coder.git"
   },
   "license": "ISC",
-  "author": "",
+  "author": "Alvaro Ansin",
   "type": "commonjs",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "sass scss/main.scss css/main.css",
+    "watch": "sass --watch scss/main.scss:css/main.css",
+    "test": "sass scss/main.scss css/main.css"
   },
   "devDependencies": {
     "sass": "^1.108.2"
