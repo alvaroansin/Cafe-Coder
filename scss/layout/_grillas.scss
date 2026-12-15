@@ -3,7 +3,6 @@
 
 $espacio-grilla: 1rem;
 
-
 .inicio_grid,
 .menu_grid,
 .sn_grid,
@@ -23,7 +22,6 @@ $espacio-grilla: 1rem;
     }
 
 }
-
 
 .inicio_grid {
     grid-template-areas:
@@ -85,7 +83,6 @@ $espacio-grilla: 1rem;
     grid-area: bebidas;
 }
 
-
 .contacto_grid {
     max-width: none;
     grid-template-areas:
@@ -93,7 +90,6 @@ $espacio-grilla: 1rem;
         "datos";
     align-content: start;
 }
-
 
 .contacto_presentacion .img_responsive {
     width: 100%;
@@ -106,14 +102,23 @@ $espacio-grilla: 1rem;
     text-align: center;
 }
 
-
 .envios_grid {
     grid-template-areas:
         "presentacion"
         "pasos"
         "coste"
-        "pedidos";
+        "pedidos"
+        "ventajas"
+        "preguntas";
     align-content: start;
+}
+
+.envios_ventajas {
+    grid-area: ventajas;
+}
+
+.envios_preguntas {
+    grid-area: preguntas;
 }
 
 
@@ -121,21 +126,17 @@ $espacio-grilla: 1rem;
     grid-area: presentacion;
 }
 
-
 .envios_pasos {
     grid-area: pasos;
 }
-
 
 .envios_coste {
     grid-area: coste;
 }
 
-
 .envios_pedidos {
     grid-area: pedidos;
 }
-
 
 .sn_grid {
     max-width: none;
@@ -145,7 +146,6 @@ $espacio-grilla: 1rem;
     align-content: start;
     text-align: center;
 }
-
 
 .sn_historia{
     grid-area: historia;
@@ -160,7 +160,6 @@ $espacio-grilla: 1rem;
     grid-area: filosofia;
 }
 
-
 @include m.desde (v.$ancho-tablet) {
     .inicio_grid,
     .menu_grid,
@@ -170,7 +169,6 @@ $espacio-grilla: 1rem;
         padding: 2rem;
     }
 }
-
 
 @include m.desde(v.$ancho-escritorio) {
     .inicio_grid {
@@ -198,12 +196,15 @@ $espacio-grilla: 1rem;
 }
 
     .envios_grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-areas:
-            "presentacion pasos"
-            "coste pedidos";
-        align-items: start;
-    }
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    grid-template-areas:
+        "presentacion pasos"
+        "coste pedidos"
+        "ventajas ventajas"
+        "preguntas preguntas";
+    align-items: start;
+}
 
     .sn_grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));

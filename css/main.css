@@ -232,6 +232,45 @@ a:visited {
   }
 }
 
+.pasos_pedido {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+  width: 100%;
+}
+.pasos_pedido li {
+  padding: 1rem;
+  border: 1px solid #ff7a18;
+  border-radius: 1rem;
+}
+.pasos_pedido li h3 {
+  color: #ff7a18;
+  font-size: 1.25rem;
+}
+.pasos_pedido li p {
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.envios_preguntas details {
+  border: 1px solid #294052;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+.envios_preguntas details summary {
+  cursor: pointer;
+  color: #38dbf8;
+}
+.envios_preguntas details[open] {
+  border-color: #ff7a18;
+}
+.envios_preguntas details[open] summary {
+  color: #ff7a18;
+  margin-bottom: 1rem;
+}
+
 .navbar_cafe {
   padding: 1rem 1.25rem;
   gap: 1rem;
@@ -377,8 +416,16 @@ footer {
 }
 
 .envios_grid {
-  grid-template-areas: "presentacion" "pasos" "coste" "pedidos";
+  grid-template-areas: "presentacion" "pasos" "coste" "pedidos" "ventajas" "preguntas";
   align-content: start;
+}
+
+.envios_ventajas {
+  grid-area: ventajas;
+}
+
+.envios_preguntas {
+  grid-area: preguntas;
 }
 
 .envios_presentacion {
@@ -444,7 +491,7 @@ footer {
   }
   .envios_grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "presentacion pasos" "coste pedidos";
+    grid-template-areas: "presentacion pasos" "coste pedidos" "ventajas ventajas" "preguntas preguntas";
     align-items: start;
   }
   .sn_grid {

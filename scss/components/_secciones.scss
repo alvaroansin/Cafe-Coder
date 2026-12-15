@@ -92,3 +92,46 @@
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
+.pasos_pedido {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0;
+    list-style: none;
+    width: 100%;
+
+    li {
+        padding: 1rem;
+        border: 1px solid v.$color-acento;
+        border-radius: v.$radio-componentes;
+        h3 {
+            color: v.$color-acento;
+            font-size: 1.25rem;
+        }
+        p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+    }
+}
+
+.envios_preguntas {
+    details {
+        border: 1px solid v.$color-borde;
+        border-radius: v.$radio-componentes;
+        padding: 1rem;
+        
+        summary {
+            cursor: pointer;
+            color: v.$color-texto;
+        }
+        &[open] {
+            border-color: v.$color-acento;
+
+            summary {
+                color: v.$color-acento;
+                margin-bottom: 1rem;
+            }
+        }
+    }
+}
