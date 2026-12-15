@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=PT+Serif+Caption:ital@0;1&display=swap" rel="stylesheet">
     <title>Cafetería y desayunos | Coder Café</title>
-    <link rel="icon" type="image/webp" href="./assets/icons/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="./assets/icons/favicon.ico">
     <meta name="description"
         content="Descubre Coder Café, una cafetería con cafés, desayunos y bocadillos. Consulta el menú y las opciones de pedido a domicilio.">
     <meta name="keywords" content="Coder Café, cafetería, cafés, desayunos, bocadillos, bebidas, pedidos a domicilio">
@@ -35,6 +35,24 @@
             }
 
             document.documentElement.classList.add("mostrar-intro");
+
+            document.addEventListener("DOMContentLoaded", () => {
+                const intro = document.querySelector(".logo-apertura");
+
+                const finalizarIntro = () => {
+                    document.documentElement.classList.remove("mostrar-intro");
+                };
+
+                if (intro) {
+                    intro.addEventListener("animationend", (evento) => {
+                        if (evento.target === intro) {
+                            finalizarIntro();
+                        }
+                    });
+                }
+
+                setTimeout(finalizarIntro, 3000);
+            });
         })();
     </script>
 </head>
@@ -131,7 +149,7 @@
                 con una buena taza de café.
             </p>
         </section>
-        <section class="descubre_inicio">
+        <section class="descubre_inicio animate__animated animate__fadeIn">
 
             <article class="bloque_ampliado tarjeta_inicio">
 
@@ -167,7 +185,7 @@
                 </a>
             </article>
         </section>
-        <section class="especialidades_inicio bloque_ampliado">
+        <section class="especialidades_inicio bloque_ampliado animate__animated animate__fadeIn">
             <h2>Nuestras especialidades</h2>
             <p>
                 Descubre nuestros productos y encuentra
