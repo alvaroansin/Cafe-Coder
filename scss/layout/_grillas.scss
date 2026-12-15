@@ -169,25 +169,34 @@ $espacio-grilla: 1rem;
 }
 
 .sn_grid {
-    max-width: none;
+    max-width: 80rem;
     grid-template-areas:
         "historia"
-        "filosofia";
+        "filosofia"
+        "invitacion";
     align-content: start;
     text-align: center;
 }
 
-.sn_historia{
+.sn_historia {
     grid-area: historia;
-}
+    padding-inline: 0;
 
-.sn_historia .img_responsive {
-    width: 100%;
-    max-width: 42rem;
+    .img_responsive {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        border-radius: v.$radio-componentes;
+    }
 }
 
 .sn_filosofia {
     grid-area: filosofia;
+}
+
+.sn_invitacion {
+    grid-area: invitacion;
 }
 
 @include m.desde (v.$ancho-tablet) {
@@ -246,10 +255,13 @@ $espacio-grilla: 1rem;
 }
 
     .sn_grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "historia filosofia";
-    align-items: center;
-    align-content: center;
-    }
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+        "historia"
+        "filosofia"
+        "invitacion";
+    align-items: stretch;
+    align-content: start;
+}
 }
 

@@ -407,6 +407,99 @@ a:visited {
     transform: none;
   }
 }
+.sn_grid h2,
+.sn_grid h3 {
+  color: #ff7a18;
+}
+.sn_grid p {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.sn_grid .sn_historia figure {
+  margin: 0;
+}
+.sn_grid .sn_historia > p {
+  max-width: 70rem;
+}
+.sn_grid .sn_etapas,
+.sn_grid .sn_valores {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  width: 100%;
+}
+.sn_grid .sn_tarjeta,
+.sn_grid .sn_valor {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  text-align: center;
+  border: 1px solid #294052;
+  border-radius: 1rem;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.sn_grid .sn_tarjeta:hover,
+.sn_grid .sn_valor:hover {
+  transform: translateY(-4px);
+  border-color: #ff7a18;
+}
+.sn_grid .sn_tarjeta p,
+.sn_grid .sn_valor p {
+  margin-bottom: 0;
+}
+.sn_grid .sn_tarjeta {
+  border-color: #ff7a18;
+  background-color: #0b1118;
+}
+.sn_grid .sn_anio {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ff7a18;
+}
+.sn_grid .sn_valor {
+  background-color: #013f7c;
+}
+.sn_grid .sn_invitacion {
+  padding: 2rem;
+  text-align: center;
+}
+.sn_grid .sn_botones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+.sn_grid .sn_botones a {
+  max-width: 100%;
+  white-space: normal;
+}
+@media (min-width: 768px) {
+  .sn_grid .sn_etapas,
+  .sn_grid .sn_valores {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .sn_grid .sn_etapas {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .sn_grid .sn_valores {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sn_grid .sn_tarjeta,
+  .sn_grid .sn_valor {
+    transition: none;
+  }
+  .sn_grid .sn_tarjeta:hover,
+  .sn_grid .sn_valor:hover {
+    transform: none;
+  }
+}
 .navbar_cafe {
   padding: 1rem 1.25rem;
   gap: 1rem;
@@ -614,23 +707,30 @@ footer {
 }
 
 .sn_grid {
-  max-width: none;
-  grid-template-areas: "historia" "filosofia";
+  max-width: 80rem;
+  grid-template-areas: "historia" "filosofia" "invitacion";
   align-content: start;
   text-align: center;
 }
 
 .sn_historia {
   grid-area: historia;
+  padding-inline: 0;
 }
-
 .sn_historia .img_responsive {
+  display: block;
   width: 100%;
-  max-width: 42rem;
+  max-width: 100%;
+  height: auto;
+  border-radius: 1rem;
 }
 
 .sn_filosofia {
   grid-area: filosofia;
+}
+
+.sn_invitacion {
+  grid-area: invitacion;
 }
 
 @media (min-width: 768px) {
@@ -665,10 +765,10 @@ footer {
     align-items: stretch;
   }
   .sn_grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "historia filosofia";
-    align-items: center;
-    align-content: center;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "historia" "filosofia" "invitacion";
+    align-items: stretch;
+    align-content: start;
   }
 }
 .menu_cabecera {

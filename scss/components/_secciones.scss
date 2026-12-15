@@ -296,3 +296,124 @@
         }
     }
 }
+.sn_grid {
+
+    h2,
+    h3 {
+        color: v.$color-acento;
+    }
+
+    p {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+    .sn_historia {
+
+        figure {
+            margin: 0;
+        }
+
+        > p {
+            max-width: 70rem;
+        }
+    }
+
+    .sn_etapas,
+    .sn_valores {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 1.5rem;
+        width: 100%;
+    }
+
+    .sn_tarjeta,
+    .sn_valor {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        padding: 1.5rem;
+        text-align: center;
+        border: 1px solid v.$color-borde;
+        border-radius: v.$radio-componentes;
+
+        transition: transform 0.3s ease,
+                    border-color 0.3s ease;
+
+        &:hover {
+            transform: translateY(-4px);
+            border-color: v.$color-acento;
+        }
+
+        p {
+            margin-bottom: 0;
+        }
+    }
+
+    .sn_tarjeta {
+        border-color: v.$color-acento;
+        background-color: v.$color-fondo;
+    }
+
+    .sn_anio {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: v.$color-acento;
+    }
+
+    .sn_valor {
+        background-color: v.$color-tarjeta;
+    }
+
+    .sn_invitacion {
+        padding: 2rem;
+        text-align: center;
+    }
+
+    .sn_botones {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+
+        a {
+            max-width: 100%;
+            white-space: normal;
+        }
+    }
+
+    @include m.desde(v.$ancho-tablet) {
+
+        .sn_etapas,
+        .sn_valores {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @include m.desde(v.$ancho-escritorio) {
+
+        .sn_etapas {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+
+        .sn_valores {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sn_grid {
+
+        .sn_tarjeta,
+        .sn_valor {
+            transition: none;
+
+            &:hover {
+                transform: none;
+            }
+        }
+    }
+}
